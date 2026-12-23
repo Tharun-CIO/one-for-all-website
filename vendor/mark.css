@@ -1,0 +1,5 @@
+.mark,.word{display:block;overflow:visible}.word g{transform-box:fill-box}.mark g{transform-box:fill-box}
+.mark-build .mark-pot{animation:mark-rise .55s cubic-bezier(.2,.9,.25,1) both}.mark-build .mark-leaves{transform-origin:50% 100%;animation:mark-grow .5s .32s cubic-bezier(.2,.9,.25,1) both}.mark-build .mark-coin{animation:mark-drop .55s .55s cubic-bezier(.2,.9,.25,1) both}
+.word-build .word-ink{animation:word-in .5s .5s cubic-bezier(.2,.9,.25,1) both}.word-build .word-dots circle{transform-box:fill-box;animation:word-dot .5s .85s cubic-bezier(.3,1.5,.5,1) both}.word-build .word-dots circle+circle{animation-delay:1s}
+@keyframes word-in{from{transform:translateY(40%);opacity:0}}@keyframes word-dot{from{transform:translateY(-220%);opacity:0}}@keyframes mark-rise{from{transform:translateY(45%);opacity:0}}@keyframes mark-grow{from{transform:scale(0);opacity:0}}@keyframes mark-drop{from{transform:translateY(-170%);opacity:0}}
+@media(prefers-reduced-motion:reduce){.mark-build g,.word-build g,.word-build circle{animation:none!important}}

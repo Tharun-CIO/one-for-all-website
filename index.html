@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--head-->
+<title>Nidhi: GST billing app for Mac and Windows</title>
+<meta name="description" content="Make quotations, purchase orders and GST invoices on your computer. Nidhi saves every PDF by year, month and week, and shows who still owes you.">
+</head>
+<body>
+<!--header-->
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-text"><h1><span>Bills that</span> <span>file</span> <span>themselves</span></h1><p>GST invoices on your computer, sorted by year, month and week.</p><div class="actions" data-downloads><a class="button" href="./downloads/Nidhi-%VERSION%-mac-arm64.dmg">Download for Mac</a><a class="button line" href="./downloads/Nidhi-%VERSION%-win-x64.exe">Download for Windows</a></div><p class="under">No account needed. <a href="#watch">Watch the two-minute tour</a></p></div>
+  <div class="press">
+    <form class="press-panel" aria-label="Try a bill"><label>Item<input id="item" value="Wooden study table" maxlength="60" autocomplete="off"></label><label>Price in rupees<input id="price" value="18500" inputmode="decimal" maxlength="12" autocomplete="off"></label><label>Client’s state<select id="state"><option value="29">Karnataka</option></select></label></form>
+    <div class="press-slot" aria-hidden="true"></div>
+    <div class="press-feed"><div class="sheet" id="bill" role="img" aria-label="A GST invoice made from the details you type"><!--bill--></div></div>
+    <p class="press-note" id="tax" aria-live="polite">Karnataka is a different state from Maharashtra, so the bill uses IGST.</p>
+  </div>
+</section>
+
+<section class="film watch" id="watch"><h2>See how it works in two minutes</h2><video id="tour" controls playsinline preload="metadata" width="1920" height="1080" poster="./tour.jpg" aria-label="Tour of the Nidhi app, with music and no speech" aria-describedby="parts"><source src="./tour.mp4" type="video/mp4"><a href="./tour.mp4">Download the video</a></video>
+<p class="fine">Choose a part to play it. The video has music and no speech. The app is shown with sample data.</p><ol class="parts" id="parts"><!--parts--></ol></section>
+
+<section class="tour" id="app"><h2>One app for the whole day</h2><div class="tabs" role="tablist" aria-label="App screens" hidden></div>
+<figure id="screen-dashboard" data-tab="Dashboard"><picture><source srcset="./app-dashboard-dark.webp" media="(prefers-color-scheme: dark)"><img src="./app-dashboard-light.webp" width="2720" height="1656" loading="lazy" alt="Nidhi dashboard: money clients owe, sales, payments, a chart of each month and things to do now"></picture><figcaption>What clients owe, sales, payments and the next things to do. Press Ctrl K or Command K to find anything.</figcaption></figure>
+<figure id="screen-bills" data-tab="Bills"><picture><source srcset="./app-bills-dark.webp" media="(prefers-color-scheme: dark)"><img src="./app-bills-light.webp" width="2720" height="1656" loading="lazy" alt="Nidhi bill list with totals to collect and overdue, numbers, clients, dates, amounts and payment status"></picture><figcaption>Quotations, purchase orders and invoices in one list. The totals on top show what to collect and what is late.</figcaption></figure>
+<figure id="screen-clients" data-tab="Clients"><picture><source srcset="./app-clients-dark.webp" media="(prefers-color-scheme: dark)"><img src="./app-clients-light.webp" width="2720" height="1656" loading="lazy" alt="Nidhi client list with billed, paid and unpaid amounts"></picture><figcaption>Each client with everything you billed them and what is left to pay.</figcaption></figure>
+<figure id="screen-templates" data-tab="Templates"><picture><source srcset="./app-templates-dark.webp" media="(prefers-color-scheme: dark)"><img src="./app-templates-light.webp" width="2720" height="1656" loading="lazy" alt="Nidhi templates page with ready-made bill designs"></picture><figcaption>Start from a ready design or make your own by dragging parts.</figcaption></figure>
+<figure id="screen-gst" data-tab="GST dates"><picture><source srcset="./app-gst-dark.webp" media="(prefers-color-scheme: dark)"><img src="./app-gst-light.webp" width="2720" height="1656" loading="lazy" alt="Nidhi page with the next GST return, the days left and the dates after it"></picture><figcaption>Return dates and certificate renewals, with a reminder before each one.</figcaption></figure>
+<p class="fine">The real app, shown with sample data.</p></section>
+
+<section class="design" id="design">
+  <div class="design-text"><h2>Drag a part. The bill is yours.</h2><p>Move anything, pick a colour, and every new bill follows.</p>
+    <div class="swatches" role="group" aria-label="Bill colour"></div>
+    <div class="movers"><button class="button line" type="button" id="up">Move up</button><button class="button line" type="button" id="down">Move down</button></div></div>
+  <ol class="board" id="board" aria-label="Bill parts. Choose one, then move it."></ol>
+</section>
+
+<section class="filing" id="filing">
+  <div class="filing-pin">
+    <h2>Generate it once. Find it in seconds.</h2>
+    <div class="desk"><div class="pile"><p>Nothing left to sort</p></div><ul class="folders"></ul></div>
+  </div>
+</section>
+
+<section class="clients" id="clients">
+  <h2>See who pays, and who still owes</h2>
+  <div class="ledger">
+    <ul class="invoices" aria-label="Example invoices"></ul>
+    <div class="account"><h3>Example client</h3><p class="owes"><strong id="unpaid"></strong><span>left to collect</span></p><div class="gauge" aria-hidden="true"><i></i></div><p class="split"><span id="paid"></span><span id="billed"></span></p></div>
+  </div>
+</section>
+
+<section class="gst" id="gst">
+  <div><h2>Your next GST dates</h2><ol class="dates"></ol><p class="fine">Standard dates for monthly filers. Nidhi reminds you, it does not file for you.</p></div>
+  <div class="finder"><h2>Find an HSN code</h2><label class="sr" for="hsn">Product, service or code</label><input id="hsn" type="search" value="computer" autocomplete="off" placeholder="Try soap, cement or software"><ul class="found" aria-live="polite"></ul><p class="fine">The app holds 22,481 codes from the GST portal list. Confirm every rate with your tax adviser.</p></div>
+</section>
+
+<section class="sister" id="factory"><div><h2>Do you run machines too?</h2><p>Thozhil shows every machine, stop and shift on one screen. Watch the 74-second tour.</p><a class="button line" href="./thozhil.html">Watch the Thozhil tour</a></div><a class="still" href="./thozhil.html" tabindex="-1" aria-hidden="true"><img src="./thozhil-tour.jpg" width="1920" height="1080" loading="lazy" alt=""></a></section>
+
+<section class="ask" id="questions"><h2>Before you download</h2><div class="answers">
+<details open><summary>Where are my bills kept?</summary><p>On your computer only. PDFs go in your Documents folder, and the rest stays in the app. Nothing is sent to us.</p></details>
+<details><summary>Do I need the internet?</summary><p>Only to download the app. Making, saving and finding bills works offline.</p></details>
+<details><summary>Does Nidhi file my GST return?</summary><p>No. It reminds you of the dates and shows the tax on your bills. You or your tax adviser file the return.</p></details>
+<details><summary>Can my team share one account?</summary><p>Not yet. This version works for one business on one computer.</p></details>
+<details><summary>What is not included yet?</summary><p>Credit notes, e-invoices, exports, reverse charge and automatic backup.</p></details>
+<p><a href="./help.html">More help</a></p></div></section>
+
+<section class="download" id="download"><h2>Make your first bill today</h2><div class="actions" data-downloads><a class="button" href="./downloads/Nidhi-%VERSION%-mac-arm64.dmg">Download for Mac</a><a class="button line" href="./downloads/Nidhi-%VERSION%-win-x64.exe">Download for Windows</a></div><p>For Mac computers with Intel, <a data-file href="./downloads/Nidhi-%VERSION%-mac-x64.dmg">use this file</a>. <a href="./download.html#install">How to install</a></p><span class="figure"><!--art--></span></section>
+</main>
+<!--footer-->
+<script type="module" src="/src/common.ts"></script>
+<script type="module" src="/src/site.ts"></script>
+</body></html>

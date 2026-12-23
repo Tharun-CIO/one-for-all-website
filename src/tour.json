@@ -1,0 +1,79 @@
+{
+  "seconds": 110,
+  "parts": [
+    {
+      "title": "Set up once",
+      "at": 7.6,
+      "steps": [
+        "Type your GSTIN",
+        "Your state fills in by itself",
+        "Add your company name",
+        "Ready to bill"
+      ]
+    },
+    {
+      "title": "Make an invoice",
+      "at": 19.6,
+      "steps": [
+        "Pick a client",
+        "Describe the item",
+        "GST adds itself",
+        "Done. It is numbered and saved"
+      ]
+    },
+    {
+      "title": "Find it later",
+      "at": 36.4,
+      "steps": [
+        "Open Saved files",
+        "Sorted by year, month and week",
+        "Every PDF is one click away"
+      ]
+    },
+    {
+      "title": "Make it yours",
+      "at": 46,
+      "steps": [
+        "Choose a design",
+        "Drag a part where you want it",
+        "Pick your colour"
+      ]
+    },
+    {
+      "title": "Get paid",
+      "at": 60.4,
+      "steps": [
+        "See what is late",
+        "Record the payment",
+        "Marked as paid"
+      ]
+    },
+    {
+      "title": "See your business",
+      "at": 70,
+      "steps": [
+        "Sales, payments and GST together",
+        "Know your best clients",
+        "Dark colours for late nights"
+      ]
+    },
+    {
+      "title": "Track GST dates",
+      "at": 82,
+      "steps": [
+        "Open GST and certificates",
+        "Your next return and the days left",
+        "See which certificates you may need"
+      ]
+    },
+    {
+      "title": "Find anything",
+      "at": 91.6,
+      "steps": [
+        "Click Find, or press Ctrl K",
+        "Type a name or a bill number",
+        "You are there"
+      ]
+    }
+  ]
+}

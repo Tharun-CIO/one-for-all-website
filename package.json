@@ -1,0 +1,20 @@
+{
+  "name": "one-for-all-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node --experimental-strip-types --no-warnings check-site.ts check"
+  },
+  "devDependencies": {
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.5"
+  }
+}
