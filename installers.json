@@ -1,14 +1,14 @@
 {
   "mac-arm64.dmg": {
-    "size": 126144763,
-    "sha": "53ea88e636fe28b2d7b3d6ade2b44148f598fee5a77d8928dcdce11a4ab1d5e3"
+    "size": 126140420,
+    "sha": "8f8eff1fcc821b91adeea0a2099aaf7b05e98ec55439b9bfa724bcc629448451"
   },
   "mac-x64.dmg": {
-    "size": 133448597,
-    "sha": "dbed24c863e2cbe9e6d0ac1f07ec45abbbcfa3cd0061519c735f3aea6b8356ff"
+    "size": 133451839,
+    "sha": "2fd8be321ba6e33bee19e63bf50eb74ed57cad63f98a79b709d4fd91db012ef2"
   },
   "win-x64.exe": {
-    "size": 126221857,
-    "sha": "398fe4ba97a52c9a2260319d5970dfa28ee894e3a438a45deaab8a17cf6d9afa"
+    "size": 126222442,
+    "sha": "cec08069b11fd274d9438fe23d8578e035ab9e7d9d0180ae431466d67ef84a89"
   }
 }
