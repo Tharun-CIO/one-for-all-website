@@ -1,0 +1,31 @@
+{
+  "framework": "vite",
+  "buildCommand": "SITE_URL=https://$VERCEL_PROJECT_PRODUCTION_URL npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/downloads/:file",
+      "destination": "https://github.com/Tharun-CIO/one-for-all-website/releases/download/nidhi-v0.1.0/:file",
+      "permanent": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "mac-arm64.dmg": {
+    "size": 126144763,
+    "sha": "53ea88e636fe28b2d7b3d6ade2b44148f598fee5a77d8928dcdce11a4ab1d5e3"
+  },
+  "mac-x64.dmg": {
+    "size": 133448597,
+    "sha": "dbed24c863e2cbe9e6d0ac1f07ec45abbbcfa3cd0061519c735f3aea6b8356ff"
+  },
+  "win-x64.exe": {
+    "size": 126221857,
+    "sha": "398fe4ba97a52c9a2260319d5970dfa28ee894e3a438a45deaab8a17cf6d9afa"
+  }
+}

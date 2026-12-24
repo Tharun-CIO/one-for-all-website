@@ -52,16 +52,13 @@ SITE_URL=https://your-domain npm run build
 
 ## Put it online
 
-1. Put the three Nidhi installers in a folder named `downloads/` before you build. The download page then shows their size and SHA-256 code. They are too big for this repository, so git ignores that folder. **Without them the download buttons lead nowhere.**
-2. Build with your web address.
-3. Upload what is in `dist/` to any static web host, and place the `downloads/` folder beside it.
-4. Use HTTPS, and show `404.html` for missing pages.
+Vercel publishes every push to `main`. `vercel.json` sets the build and sends the download buttons to the installers in this repository's [releases](https://github.com/Tharun-CIO/one-for-all-website/releases), because they are too big for the website itself.
 
-The installer names are `Nidhi-<version>-mac-arm64.dmg`, `Nidhi-<version>-mac-x64.dmg` and `Nidhi-<version>-win-x64.exe`. The version comes from `package.json`.
+For a new Nidhi version, upload its installers to a release named `nidhi-v<version>` first. `installers.json` holds the sizes and SHA-256 codes that the download page shows.
 
 ## Test it
 
-Build the website and start the preview, then run this in a second terminal. It needs Google Chrome and the installers in `downloads/`.
+Build the website and start the preview, then run this in a second terminal. It needs Google Chrome, and the installers in a `downloads/` folder.
 
 ```bash
 npm run check

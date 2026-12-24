@@ -24,8 +24,10 @@ const PAGES = ['index', 'thozhil', 'download', 'help', 'privacy', '404']
 /** The public address, for example SITE_URL=https://example.com npm run build. Search and share tags need it, so they are left out without it. */
 const site = (process.env.SITE_URL ?? '').replace(/\/+$/, '')
 const installer = (file: string) => join(import.meta.dirname, 'downloads', `Nidhi-${version}-${file}`)
-const size = (_: string, file: string) => existsSync(installer(file)) ? `${Math.round(statSync(installer(file)).size / 1e6)} MB` : 'size not known'
-const sha = (_: string, file: string) => existsSync(installer(file)) ? createHash('sha256').update(readFileSync(installer(file))).digest('hex') : 'not built yet'
+/** Sizes and codes of the published installers, written by `npm run repo`. Used where the installers themselves are not present, as on Vercel. */
+const published: Record<string, { size: number; sha: string }> = existsSync(join(import.meta.dirname, 'installers.json')) ? JSON.parse(readFileSync(join(import.meta.dirname, 'installers.json'), 'utf8')) : {}
+const size = (_: string, file: string) => existsSync(installer(file)) ? `${Math.round(statSync(installer(file)).size / 1e6)} MB` : published[file] ? `${Math.round(published[file].size / 1e6)} MB` : 'size not known'
+const sha = (_: string, file: string) => existsSync(installer(file)) ? createHash('sha256').update(readFileSync(installer(file))).digest('hex') : published[file]?.sha ?? 'not built yet'
 const escape = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;')
 function complete(html: string, path: string, build: boolean): string {
   const name = path.replace(/^\//, '').replace(/\.html$/, '') || 'index', title = /<title>(.*?)<\/title>/.exec(html)![1]!, about = /name="description" content="(.*?)"/.exec(html)![1]!, url = `${site}/${name === 'index' ? '' : `${name}.html`}`
